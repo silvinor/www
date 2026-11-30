@@ -45,12 +45,14 @@ js:
   popper:
     # Popper JS v2
     url: "https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
-    hash: "sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+    hash: "sha256-whL0tQWoY1Ku1iskqPFvmZ+CHsvmRWx/PIoEvIeWh4I="
   bootstrap:
     # Bootstrap v5.3.8
     url: https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.min.js
     hash: "sha256-rs98T2QguTYrysS3I/ILYXg1ufLcWwex6VpjAA4s62w="
-  # fuse:
-  #   # Fuse.js v7.5.0, ES module only. Loaded by pages with `search: true`.
-  #   url: "https://cdn.jsdelivr.net/npm/fuse.js@7.5.0/dist/fuse.min.mjs"
-  #   hash: "sha256-WrUk0SSSuyM1aOlgAEbhqqliPTbr5olYkUT33Jsdpvc="
+  fuse:
+    # Fuse.js v7.5.0, ES module only.
+    url: "https://cdn.jsdelivr.net/npm/fuse.js@7.5.0/dist/fuse.min.mjs"
+    hash: "sha256-WrUk0SSSuyM1aOlgAEbhqqliPTbr5olYkUT33Jsdpvc="
+  search:
+    url: "/assets/js/search.js"

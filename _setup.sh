@@ -15,5 +15,6 @@ figlet " Setup"
 
 # Gems (Jekyll 4 self-build set) and npm packages
 JEKYLL_SELF_BUILD=1 bundle install
+[ -f package.json ] && npm install
 
-echo "Done. Run ./_dev.sh"
+echo "Done."

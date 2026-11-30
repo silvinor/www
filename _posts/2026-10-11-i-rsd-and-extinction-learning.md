@@ -24,9 +24,9 @@ The second is a set of animal studies I spent time with this year in my neurosci
 
 Put the two together and there's an obvious question. Does ADHD slow down the unlearning of social fear? If the dopamine "it didn't happen" signal is weaker in ADHD, then every rejection that doesn't come would teach us a little less than it teaches everyone else. Over years, the fear wouldn't fade; it would pile up. And what it piled up into might look a lot like complex PTSD, without any single trauma behind it.
 
-That's my idea. It isn't proven, and I'll say where it could be wrong. [^a]
+At least that's my thinking. It's not proven yet, and I'll say where I could be wrong in what follows. [^a]
 
-## <i class="fas text-body-tertiary">1</i> RSD is a name, not yet a diagnosis
+## <i class="fas text-body-tertiary">1</i> RSD is just a name, not a diagnosis
 
 You won't find RSD in the DSM or the ICD. The term came from the psychiatrist William Dodson, who first wrote about it in lay publications, based on what he saw in his adult ADHD patients. In a 2024 editorial, he and Edward Modestino describe it as episodes that start with a perceived rejection and move straight into a painful low mood. [^1] They also admit that, at the time, there was no scientific publication with evidence for it; journals often turned their own paper down because nothing on it existed yet.
 

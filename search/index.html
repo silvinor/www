@@ -1,0 +1,48 @@
+---
+layout: default
+title: Search
+script: >-
+  document.getElementById('search_btn')?.remove();
+---
+
+<h1 class="title text-center mb-4 mt-5">Search</h1>
+<form class="mb-4 mx-auto" style="max-width: 32rem" role="search" method="get" action="{{ '/search/' | relative_url }}">
+  <div class="input-group">
+    <input id="search_query" class="form-control" type="search" name="q" required placeholder="Search..." aria-label="Search" autocomplete="off" autofocus>
+    <button class="btn btn-outline-success" type="submit"><i class="fas fa-search"></i></button>
+  </div>
+</form>
+<p id="search_status" class="text-center text-body-secondary"></p>
+<ul id="search_results" class="list-unstyled"></ul>
+
+<script>
+  // siteSearch is in assets/js/search.js, which loads near the end of the page
+  document.addEventListener('DOMContentLoaded', function () {
+    const input = document.getElementById('search_query');
+    const status = document.getElementById('search_status');
+    const results = document.getElementById('search_results');
+    input.value = (new URLSearchParams(location.search).get('q') || '').trim();
+
+    function render() {
+      const q = input.value.trim();
+      // Keep the search in the URL, so a reload or a shared link shows the same results
+      history.replaceState(null, '', q ? '?q=' + encodeURIComponent(q) : location.pathname);
+      if (!q) {
+        results.replaceChildren();
+        status.textContent = '';
+        return;
+      }
+      const n = siteSearch.show(q, results);
+      if (n === null) { status.textContent = 'Loading...'; return; }
+      status.textContent = n + (n === 1 ? ' result' : ' results') + ' for "' + q + '"';
+    }
+
+    input.addEventListener('input', render);
+    input.form.addEventListener('submit', function (e) { e.preventDefault(); render(); });
+    render();
+    siteSearch.load().then(render, function (err) {
+      status.textContent = 'Search is not available right now.';
+      console.error(err);
+    });
+  });
+</script>

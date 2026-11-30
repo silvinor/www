@@ -1,5 +1,15 @@
 
 <script>
+  // Search button: a mouse or touch click opens the modal in assets/js/search.js, which listens on #search_input.
+  // The Enter key follows the link to /search/. e.detail counts clicks, so 0 means the keyboard.
+  document.getElementById('search_btn')?.addEventListener('click', function (e) {
+    if (e.detail === 0) return;
+    e.preventDefault();
+    document.getElementById('search_input').click();
+  });
+</script>
+
+<script>
   document.querySelectorAll('sup[id^="fnref:"]').forEach(sup => {
     const next = sup.nextSibling;
 

@@ -5,7 +5,7 @@
 {%- include meta.liquid -%}
 {%- assign navBar = site.data.navbar | default: false -%}
 {%- if navBar == false -%}
-  {%- assign navBar = site.data.sample-navbar | default: false -%}
+  {%- assign navBar = site.data['sample-navbar'] | default: false -%}
 {%- endif -%}
 {%- if navBar != false -%}
   {%- if navBar.menu -%}
@@ -169,13 +169,7 @@
         {%- endfor -%}
 
       </ul>
-      {%- if navBar.action -%}
-        <form class="d-flex">
-          {%- for item in navBar.action -%}
-            <a class="btn btn-sm {{ item.class }}" href="{{ item.url | absolute_url }}">{{ item.button }}</a>
-          {%- endfor -%}
-        </form>
-      {%- endif -%}
+      {%- include custom-navbar-right.html -%}
     </div>
 
     {%- case navbarContainer -%}

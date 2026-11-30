@@ -1,0 +1,5 @@
+<form id="search_form" class="d-flex ms-auto" role="search" method="get" action="{{ '/search/' | relative_url }}"
+  data-fuse="{{ meta.js.fuse.url }}" data-index="{{ '/search/search.json' | relative_url }}">
+  <input id="search_input" type="hidden" name="q">
+  <a id="search_btn" class="btn btn-sm btn-link" href="{{ '/search/' | relative_url }}" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></a>
+</form>
